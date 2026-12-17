@@ -1,0 +1,18 @@
+:root{color-scheme:light;--ink:#19242e;--soft:#4a5763;--blue:#22589a;--line:#d5d9de;background:#f7f8fa;color:var(--ink);font:100%/1.7 system-ui,-apple-system,"Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0}.wrap{width:min(64rem,calc(100% - 3rem));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;min-height:5rem}
+.brand{display:inline-flex;align-items:center;gap:.75rem;font-size:1.125rem;font-weight:750;color:var(--ink);text-decoration:none}
+main{padding-block:5.7rem 4rem}h1{margin:0 0 3.5rem;font-weight:780;font-size:clamp(2.4rem,7vw,3.75rem);line-height:1.18;letter-spacing:-.035em}
+#projects{border-top:2px solid var(--ink)}.entries{margin:0;padding:0;list-style:none}
+.entry{display:grid;grid-template-columns:8rem minmax(0,1fr) max-content;gap:1.75rem;align-items:baseline;padding:1.9rem 0 2.05rem;border-bottom:1px solid var(--line)}
+time{font:0.9rem/1.5 ui-monospace,monospace;color:var(--soft)}
+h2{margin:0 0 .55rem;font-size:clamp(1.3rem,4vw,1.75rem);line-height:1.35}p{margin:0;color:var(--soft)}a{color:var(--blue);text-underline-offset:.2em}.action{font-weight:650}.empty{padding:2rem 0;border-bottom:1px solid var(--line)}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+@media(max-width:42rem){.wrap{width:calc(100% - 2rem)}header .wrap{min-height:4rem}main{padding-block:3rem}h1{margin-bottom:2rem}.entry{grid-template-columns:minmax(0,1fr);gap:.65rem;padding-block:1.4rem}.action{justify-self:start}}
+[hidden]{display:none!important}
+.filters{display:flex;align-items:center;gap:.65rem .85rem;flex-wrap:wrap;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.filters label{font-size:.9rem;font-weight:650;color:var(--soft)}
+.filters input,.filters button{min-height:2.65rem;border:1px solid #a7b2be;border-radius:.35rem;padding:.35rem .7rem;background:#fff;color:var(--ink);font:inherit}
+.filters button{color:var(--blue);cursor:pointer}
+.filters :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.filter-result{padding:1.5rem 0;border-bottom:1px solid var(--line)}
