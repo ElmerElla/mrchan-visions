@@ -13,6 +13,6 @@ const entries=(existsSync(dir)?readdirSync(dir,{withFileTypes:true}):[]).filter(
 }).sort((a,b)=>b.date.localeCompare(a.date)||a.slug.localeCompare(b.slug));
 const html=entries.length?'<ol class="entries">'+entries.map(({title,description,date,slug})=>{
   const href='/projects/'+slug+'/';
-  return '<li class="entry"><time datetime="'+date+'">'+date.replaceAll('-','.')+'</time><div><h2><a href="'+href+'">'+escape(title)+'</a></h2><p>'+escape(description)+'</p></div><a class="action" href="'+href+'" aria-label="查看作品：'+escape(title)+'">查看作品</a></li>';
-}).join('')+'</ol>':'<p class="empty">暂无作品。</p>';
+  return '<li class="entry"><time datetime="'+date+'">'+date.replaceAll('-','.')+'</time><div><h2><a href="'+href+'">'+escape(title)+'</a></h2><p>'+escape(description)+'</p></div><a class="action" href="'+href+'" aria-label="阅读：'+escape(title)+'">阅读</a></li>';
+}).join('')+'</ol>':'<p class="empty">暂无刊物。</p>';
 writeFileSync(new URL('index.html',dist),readFileSync(new URL('./page.html',import.meta.url),'utf8').replace('{{entries}}',()=>html));
